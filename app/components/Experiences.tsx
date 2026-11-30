@@ -30,7 +30,7 @@ const experiences = [
     icon: FaLaptopCode,
   },
   {
-    title: "AI Research Engineer - Text-to-Image Hallucinations",
+    title: "AI Research Engineer",
     company: "VizyPlan",
     location: "Boston, Massachusetts, United States",
     icon: FaLaptopCode,
@@ -54,7 +54,7 @@ const experiences = [
     icon: FaSearch,
   },
   {
-    title: "Research Assistant - Human-in-the-Loop",
+    title: "Research Assistant - HITL",
     company: "WPI, Department of Data Science",
     location: "Worcester, Massachusetts, United States",
     icon: FaGraduationCap,
