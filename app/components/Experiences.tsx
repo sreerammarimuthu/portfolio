@@ -18,19 +18,19 @@ const experiences = [
     location: "Boston, Massachusetts, United States",
     icon: FaSearch,
   },
-  {
-    title: "Human-AI Researcher",
-    company: "Worcester Polytechnic Institute",
-    date: "October 2025 - Present",
-    location: "Worcester, Massachusetts, United States",
-    icon: FaSearch,
-  },
-  {
+    {
     title: "Ambassador",
     company: "Thinking About Thinking",
     date: "April 2026 - Present",
     location: "Worcester, Massachusetts, United States",
     icon: FaLaptopCode,
+  },
+  {
+    title: "Human-AI Researcher",
+    company: "Worcester Polytechnic Institute",
+    date: "October 2025 - September 2026",
+    location: "Worcester, Massachusetts, United States",
+    icon: FaSearch,
   },
   {
     title: "AI Research Engineer",
