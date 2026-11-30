@@ -7,6 +7,7 @@ const navItems = [
   { name: "About", href: "#about" },
   { name: "Experience", href: "#experiences" },
   { name: "Projects", href: "#research-projects" },
+  { name: "Publications", href: "#publications" },
   { name: "Achievements", href: "#awards-honors" },
   { name: "Contact", href: "#get-in-touch" },
 ]
@@ -87,4 +88,3 @@ export default function Header() {
     </header>
   )
 }
-
