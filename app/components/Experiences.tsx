@@ -18,7 +18,7 @@ const experiences = [
     icon: FaSearch,
   },
   {
-    title: "Human-AI Researcher - AI Hallucinations, Calibration, Evals",
+    title: "Human-AI Researcher",
     company: "Worcester Polytechnic Institute",
     location: "Worcester, Massachusetts, United States",
     icon: FaSearch,
