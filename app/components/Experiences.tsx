@@ -18,7 +18,7 @@ const experiences = [
     icon: FaSearch,
   },
   {
-    title: "Human-AI Researcher",
+    title: "Human-AI Researcher - AI Hallucinations, Calibration, Evals",
     company: "Worcester Polytechnic Institute",
     location: "Worcester, Massachusetts, United States",
     icon: FaSearch,
@@ -30,13 +30,13 @@ const experiences = [
     icon: FaLaptopCode,
   },
   {
-    title: "AI Research Engineer",
+    title: "AI Research Engineer - Text-to-Image Hallucinations",
     company: "VizyPlan",
     location: "Boston, Massachusetts, United States",
     icon: FaLaptopCode,
   },
   {
-    title: "Data Scientist",
+    title: "Data Scientist - Intern",
     company: "Harvard Medical School & MGH",
     location: "Boston, Massachusetts, United States",
     icon: FaSearch,
@@ -54,7 +54,7 @@ const experiences = [
     icon: FaSearch,
   },
   {
-    title: "Research Assistant",
+    title: "Research Assistant - Human-in-the-Loop",
     company: "WPI, Department of Data Science",
     location: "Worcester, Massachusetts, United States",
     icon: FaGraduationCap,
@@ -72,7 +72,7 @@ const experiences = [
     icon: FaLaptopCode,
   },
   {
-    title: "Research Assistant",
+    title: "Research Assistant - AI Fairness",
     company: "WPI, The Business School",
     location: "Worcester, Massachusetts, United States",
     icon: FaLaptopCode,
@@ -84,7 +84,7 @@ const experiences = [
     icon: FaSearch,
   },
   {
-    title: "Research Assistant",
+    title: "Research Assistant - Crime Data",
     company: "WPI, The Business School",
     location: "Worcester, Massachusetts, United States",
     icon: FaGraduationCap,
