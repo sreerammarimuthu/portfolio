@@ -20,17 +20,8 @@ const experiences = [
     title: "Data Scientist",
     company: "Mass General Brigham Research",
     date: "November 2025 - Present",
-    duration: "1 year 1 month",
     location: "Boston, Massachusetts, United States",
     icon: FaSearch,
-    description: [
-      "📍The Mongan Institute, Health Policy Research Center , PIs - Dr. Stephen Bartels (the Director), Dr. Giselle Perez",
-      "Lead statistical analysis for a PCORI-funded study evaluating interventions to improve burnout and build resilience among behavioral health residential staff.",
-      "Model longitudinal outcomes on validated psychometric measures ([e.g., burnout and resilience scales]) using multilevel mixed-effects models, accounting for repeated measures nested within staff and sites.",
-      "Apply survival analysis to model time to staff turnover, handling right-censoring, & time-varying covariates.",
-      "Resolved data challenges including attrition across waves, missing follow-ups, inconsistent site-level records.",
-      "Built reproducible data pipelines and monitoring dashboards for data curation, visualization, and project evaluation to support PI-level decision-making and manuscript preparation.",
-    ],
   },
     {
     title: "Human-AI Researcher",
