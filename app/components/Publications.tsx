@@ -4,16 +4,16 @@ import { FaBookOpen, FaExternalLinkAlt } from "react-icons/fa"
 
 const publications = [
   {
-    title: "Human-Centered Exploration of Table Unionability",
-    authors: "Nina Klimenkova, Sreeram Marimuthu, Roee Shraga",
-    venue: "Proceedings of the VLDB Endowment (PVLDB), Vol. 19(9) · VLDB 2026",
-    link: "https://dl.acm.org/doi/abs/10.14778/3819518.3819537",
-  },
-  {
     title: "Right for the Wrong Reasons: A Benchmark for Hallucination and Clinical Safety in AI Health Triage",
     authors: "Sreeram Marimuthu, Roee Shraga, Xiaozhong Liu, Patricia L. Mabry",
     venue: "BioDMS Workshop @ VLDB 2026",
     link: "https://openreview.net/forum?id=N6oia01YDX",
+  },
+  {
+    title: "Human-Centered Exploration of Table Unionability",
+    authors: "Nina Klimenkova, Sreeram Marimuthu, Roee Shraga",
+    venue: "Proceedings of the VLDB Endowment (PVLDB), Vol. 19(9) · VLDB 2026",
+    link: "https://dl.acm.org/doi/abs/10.14778/3819518.3819537",
   },
   {
     title: "Latent Profiles of Adverse Childhood Experiences and Alcohol and Drug Use in Latino College Students",
