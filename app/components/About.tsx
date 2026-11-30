@@ -22,7 +22,7 @@ export default function About() {
               NF put it best: "What's my definition of success? Creating something no one else can."      
             </p>     
             <p className="text-gray-300 mb-6 text-justify">
-              My goal? Leave the world a better place than I found it & let my work do the same. It’s the thread running through everything I’ve done so far, and I plan to keep chasing it, with more research & maybe a PhD along the way.    
+              My goal? Leave the world a better place than I found it & let my work do the same. It’s the thread running through everything I’ve done so far, and I plan to keep chasing it.    
             </p>     
             <p className="text-gray-300 mb-6 text-justify">
               I’ve spent 4+ years working across tech, research, and impact, from my time at Accenture as an analyst to numerous research positions at WPI, Harvard Medical School, non-profits, the City, a few startups and the healthcare sector, utilizing data & AI to drive real change.     
