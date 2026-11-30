@@ -11,19 +11,19 @@ const publications = [
   },
   {
     title: "Human-Centered Exploration of Table Unionability",
-    authors: "Nina Klimenkova, Sreeram Marimuthu, Roee Shraga",
+    authors: "Nina Klimenkova*, Sreeram Marimuthu*, Roee Shraga",
     venue: "Proceedings of the VLDB Endowment (PVLDB), Vol. 19(9) · VLDB 2026",
     link: "https://dl.acm.org/doi/abs/10.14778/3819518.3819537",
   },
   {
     title: "Latent Profiles of Adverse Childhood Experiences and Alcohol and Drug Use in Latino College Students",
-    authors: "L.A. Blanco, M. Pedus, S. Marimuthu, A.N. Dinh, F. Castro-Ramirez, et al.",
+    authors: "L.A. Blanco, M. Pedus, S. Marimuthu, A.N. Dinh, F. Castro-Ramirez,  A. Mayorga, A. Bravo, J. Zhen-Duan",
     venue: "Hispanic Journal of Behavioral Sciences · 2026",
     link: "https://journals.sagepub.com/doi/abs/10.1177/07399863261486536",
   },
   {
     title: "Humans, Machine Learning, and Language Models in Union: A Cognitive Study on Table Unionability",
-    authors: "Sreeram Marimuthu, Nina Klimenkova, Roee Shraga",
+    authors: "Sreeram Marimuthu*, Nina Klimenkova*, Roee Shraga",
     venue: "HILDA Workshop @ ACM SIGMOD 2025",
     link: "https://dl.acm.org/doi/10.1145/3736733.3736740",
   },
