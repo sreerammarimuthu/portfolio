@@ -14,102 +14,119 @@ const experiences = [
   {
     title: "Data Scientist",
     company: "Mass General Brigham Research",
+    date: "November 2025 - Present",
     location: "Boston, Massachusetts, United States",
     icon: FaSearch,
   },
   {
     title: "Human-AI Researcher",
     company: "Worcester Polytechnic Institute",
+    date: "October 2025 - Present",
     location: "Worcester, Massachusetts, United States",
     icon: FaSearch,
   },
   {
     title: "Ambassador",
     company: "Thinking About Thinking",
+    date: "April 2026 - Present",
     location: "Worcester, Massachusetts, United States",
     icon: FaLaptopCode,
   },
   {
     title: "AI Research Engineer",
     company: "VizyPlan",
+    date: "September 2025 - December 2025",
     location: "Boston, Massachusetts, United States",
     icon: FaLaptopCode,
   },
   {
-    title: "Data Scientist - Intern",
+    title: "Data Scientist",
     company: "Harvard Medical School & MGH",
+    date: "June 2025 - September 2025",
     location: "Boston, Massachusetts, United States",
     icon: FaSearch,
   },
   {
     title: "AI & Analytics Engineer",
     company: "Worcester Polytechnic Institute",
+    date: "June 2025 - August 2025",
     location: "Worcester, Massachusetts, United States",
     icon: FaLaptopCode,
   },
   {
     title: "Research Analyst",
     company: "The City of Worcester",
+    date: "September 2024 - May 2025",
     location: "Worcester, Massachusetts, United States",
     icon: FaSearch,
   },
   {
-    title: "Research Assistant - HITL",
+    title: "Research Assistant",
     company: "WPI, Department of Data Science",
+    date: "August 2024 - May 2025",
     location: "Worcester, Massachusetts, United States",
     icon: FaGraduationCap,
   },
   {
     title: "Data Analyst | Ambassador",
     company: "WPI Graduate & Professional Studies",
+    date: "September 2024 - May 2025",
     location: "Worcester, Massachusetts, United States",
     icon: FaUsers,
   },
   {
     title: "Machine Learning Engineer",
     company: "Discern Health",
+    date: "August 2024 - December 2024",
     location: "Worcester, Massachusetts, United States",
     icon: FaLaptopCode,
   },
   {
-    title: "Research Assistant - AI Fairness",
+    title: "Research Assistant",
     company: "WPI, The Business School",
+    date: "August 2024 - December 2024",
     location: "Worcester, Massachusetts, United States",
     icon: FaLaptopCode,
   },
   {
     title: "Research Intern",
     company: "Advocates for Community Transformation (ACT)",
+    date: "May 2024 - July 2024",
     location: "Dallas, Texas, United States",
     icon: FaSearch,
   },
   {
-    title: "Research Assistant - Crime Data",
+    title: "Research Assistant",
     company: "WPI, The Business School",
+    date: "March 2024 - June 2024",
     location: "Worcester, Massachusetts, United States",
     icon: FaGraduationCap,
   },
   {
     title: "Application Development Analyst",
     company: "Accenture",
+    date: "December 2022 - July 2023",
     location: "Chennai, Tamil Nadu, India",
     icon: FaBriefcase,
   },
   {
     title: "Application Development Associate",
     company: "Accenture",
+    date: "August 2021 - November 2022",
     location: "Chennai, Tamil Nadu, India",
     icon: FaLaptopCode,
   },
   {
     title: "Co-Founder",
     company: "Countdown Events",
+    date: "August 2018 - July 2020",
     location: "Chennai, Tamil Nadu, India",
     icon: FaCalendarAlt,
   },
   {
     title: "Inplant Trainee",
     company: "GRAPHITE INDIA LTD.",
+    date: "December 2019",
     location: "Hunsur, Karnataka, India",
     icon: FaChalkboardTeacher,
   },
@@ -159,6 +176,7 @@ export default function Experiences() {
                         {exp.title}
                       </h3>
                       <p className="text-violet-300 text-sm sm:text-base truncate">{exp.company}</p>
+                      <p className="text-gray-400 text-xs sm:text-sm">{exp.date}</p>
                       <p className="text-gray-400 text-xs sm:text-sm">{exp.location}</p>
                     </div>
                   </div>
