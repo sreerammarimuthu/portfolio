@@ -13,22 +13,22 @@ export default function About() {
               Hi, I'm Sreeram
             </h1>
             <p className="text-gray-300 mb-6 text-justify">
-              I’m a Data Scientist & AI Researcher with a Master’s from WPI, I thrive at the intersection of curiosity & meaningful impact.    
+              I'm a Data Scientist at Mass General Brigham and an AI researcher with a Master's from WPI. Most of my work comes back to one question: how do we make AI reliable enough to trust when the stakes are high, especially in medicine and healthcare
             </p>
             <p className="text-gray-300 mb-6 text-justify">
-              My research lives at the intersection of people & technology, diving into Human-AI interaction, LLM Evaluation & Hallucination mitigation, NLP, Data Integration, Behavioral analysis, and Cognitive Psychology. Lately, I’ve been researching how AI connects across disciplines, with a focus on making it more reliable, fair, and effectively applied in medicine & healthcare.    
+              My research focuses on LLM evaluation, hallucination detection and mitigation, clinical AI, human-AI interaction and NLP. Lately I've been testing how LLMs reason and fail in clinical settings, like emergency triage. I also built and published a human-in-the-loop data integration approach with LLMs (PVLDB 2026).   
             </p>
             <p className="text-gray-300 mb-6 text-justify">
               NF put it best: "What's my definition of success? Creating something no one else can."      
             </p>     
             <p className="text-gray-300 mb-6 text-justify">
-              My goal? Leave the world a better place than I found it & let my work do the same. It’s the thread running through everything I’ve done so far, and I plan to keep chasing it.    
+              My goal is to leave the world a better place than I found it and let my work do the same.   
             </p>     
             <p className="text-gray-300 mb-6 text-justify">
-              I’ve spent 4+ years working across tech, research, and impact, from my time at Accenture as an analyst to numerous research positions at WPI, Harvard Medical School, non-profits, the City, a few startups and the healthcare sector, utilizing data & AI to drive real change.     
+              Over the past 4+ years, I've worked at Accenture as an Application Development Analyst & done research at WPI, Harvard Medical School, non-profits, the City, and a few healthcare startups.  
             </p> 
             <p className="text-gray-300 mb-6 text-justify">
-              I’m always happy to talk about what I’m working on or swap ideas. Beyond data/AI, you'll find me on the soccer field, immersed in a movie/anime, or on hiking trails.          
+              Beyond data and AI, you'll find me on the soccer field, watching a movie or anime, playing chess or out on a hiking trail.          
             </p> 
             <p className="text-gray-300 mb-6 text-justify">
               If you’re after someone who thrives on solving the complex challenges in the data/AI space, let’s connect!     
